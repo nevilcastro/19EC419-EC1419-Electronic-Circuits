@@ -22,10 +22,8 @@
 ## LT spice circuit diagram
 
 
-## LT spice output graph
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/9d388049-eaf2-4c43-bac4-f71c53c2c910" />
 
-## Tabulation
-
-## calculation
 
 ## result
+Thus the Wien Bridge Oscillator was designed and simulated using LTspice and constructed for the given cut-off frequency.
