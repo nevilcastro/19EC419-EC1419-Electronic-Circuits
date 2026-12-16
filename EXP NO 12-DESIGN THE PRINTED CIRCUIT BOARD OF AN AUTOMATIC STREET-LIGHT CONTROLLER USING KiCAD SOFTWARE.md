@@ -8,9 +8,7 @@
 
 
 ## Kicad circuit diagram
-
-## PCB layout view
-
-## PCB 3D view
+<img width="1026" height="1388" alt="image" src="https://github.com/user-attachments/assets/a3a07d49-e2ec-46f6-a183-c5bd23a44312" />
 
 ## result
+The LED flasher PCB was successfully designed using KiCad, fabricated, assembled and soldered. On applying a 9V power supply, the two LEDs flashed alternately, confirming the proper operation of the circuit.
