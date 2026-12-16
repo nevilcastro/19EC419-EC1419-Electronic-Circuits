@@ -8,10 +8,11 @@
 <img width="540" height="138" alt="image" src="https://github.com/user-attachments/assets/37828781-c043-496d-9cbf-caafe7d24c44" />
 
 
-## tabulation
-
 ## output graph sheet
+<img width="733" height="1336" alt="image" src="https://github.com/user-attachments/assets/74d02666-8df8-4363-a76c-64859d14b0e6" />
 
 ## calculation
+<img width="1600" height="1308" alt="image" src="https://github.com/user-attachments/assets/842ed50a-79b1-4849-8812-68e2547518f1" />
 
 ## result
+Thus, the three-section RC phase shift oscillator using BC107 was successfully constructed, and sinusoidal oscillations were obtained.
