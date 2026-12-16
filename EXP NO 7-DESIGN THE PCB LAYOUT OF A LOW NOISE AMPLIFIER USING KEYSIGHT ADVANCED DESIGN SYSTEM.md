@@ -8,8 +8,12 @@
 <img width="605" height="150" alt="image" src="https://github.com/user-attachments/assets/e78b71c6-a340-4403-b5b3-32229f251f05" />
 
 
-## ADS circuit diagram
+## ADS circuit diagram 
+<img width="1600" height="1187" alt="image" src="https://github.com/user-attachments/assets/932561b0-dde4-4e88-9923-558f44ba9d9f" />
 
 ## output waveforms
+<img width="1600" height="733" alt="image" src="https://github.com/user-attachments/assets/71707163-bcf2-4b34-a4a9-1f6084d57820" />
+
 
 ## result
+The PCB of the low-noise amplifier was successfully designed in Keysight ADS. Layout verification was performed, and the RF performance was analysed using S-parameter simulation.
