@@ -9,8 +9,17 @@
 
 ## tinker cad circuit diagram
 
-## ripple factor calculation
+<img width="1600" height="706" alt="image" src="https://github.com/user-attachments/assets/e9c20c65-c9ec-4781-bcff-18a2ac7eb877" />
+
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/3b0fdbfb-a35b-4a17-8080-c3762d098594" />
+
+
+
 
 ## output graph
 
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/a234409f-4ff8-403c-9791-dac7d9be1539" />
+
 ## result
+
+Thus the half wave rectifier and full wave rectifier with and without filter is simulated using TINA CAD and the waveforms are plotted.
