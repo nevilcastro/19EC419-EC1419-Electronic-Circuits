@@ -9,7 +9,10 @@
 
 
 ## Kicad circuit diagram
+<img width="1600" height="745" alt="image" src="https://github.com/user-attachments/assets/0d46b6d1-866c-471b-a572-c2fa1e055673" />
 
 ## output waveform
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/72276d57-a52d-44fe-a5e6-7aeb18e039dd" />
 
 ## result
+Thus, the schematic of a single-stage amplifier was designed and its PCB layout was designed using industry-standard tools, and the design for fabrication was prepared.
