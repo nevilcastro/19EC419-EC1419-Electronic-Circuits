@@ -6,7 +6,12 @@
 
 
 ## Kicad circuit diagram
+<img width="1600" height="1512" alt="image" src="https://github.com/user-attachments/assets/406386df-441f-4644-866c-ebe0e4ac131f" />
 
 ## output waveform
+<img width="1600" height="1122" alt="image" src="https://github.com/user-attachments/assets/6f9148ee-2b0f-4f52-b78d-a80406c949b9" />
+
 
 ## result
+Thus, the temperature sensor circuit to display the output on an LCD was designed and simulated, and the PCB for the circuit was created.
+ 
