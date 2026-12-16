@@ -6,7 +6,10 @@
 
 
 ## LT spice circuit diagram
+<img width="1600" height="1163" alt="image" src="https://github.com/user-attachments/assets/964f889b-99fb-4180-abd0-25f4d7c92828" />
 
 ## output graph
+<img width="1600" height="847" alt="image" src="https://github.com/user-attachments/assets/f28dc725-bdce-4712-a43a-ecb61905c315" />
 
 ## result
+Thus, a regulated power supply circuit using a voltage regulator IC was designed and the circuit was simulated using LTspice. Its performance under different load conditions was tested.
